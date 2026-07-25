@@ -93,8 +93,8 @@ LightmapSettings:
     m_ExportTrainingData: 0
     m_TrainingDataDestination: TrainingData
     m_LightProbeSampleCountMultiplier: 4
-  m_LightingDataAsset: {fileID: 112000000, guid: 6e95c9b4ab414ba4e99e0227561fa447, type: 2}
-  m_LightingSettings: {fileID: 4890085278179872738, guid: 42c71e9a61f407e449377638b01b7c05, type: 2}
+  m_LightingDataAsset: {fileID: 112000000, guid: 587c84d10e455d447ab9895c67f5e8ae, type: 2}
+  m_LightingSettings: {fileID: 4890085278179872738, guid: 38ce76c6b14db2949b96d9ecfce82db6, type: 2}
 --- !u!196 &4
 NavMeshSettings:
   serializedVersion: 2
@@ -4094,7 +4094,7 @@ Light:
   m_GameObject: {fileID: 308494733}
   m_Enabled: 1
   serializedVersion: 12
-  m_Type: 2
+  m_Type: 0
   m_Color: {r: 0.7436231, g: 0.6808473, b: 0.9433962, a: 1}
   m_Intensity: 1
   m_Range: 3.9448333
@@ -5268,7 +5268,7 @@ Light:
   m_GameObject: {fileID: 424607689}
   m_Enabled: 1
   serializedVersion: 12
-  m_Type: 2
+  m_Type: 0
   m_Color: {r: 0.9622642, g: 0.64146614, b: 0.06808472, a: 1}
   m_Intensity: 2.5
   m_Range: 2.8099542
@@ -6780,7 +6780,7 @@ Light:
   m_GameObject: {fileID: 556295292}
   m_Enabled: 1
   serializedVersion: 12
-  m_Type: 2
+  m_Type: 0
   m_Color: {r: 0.33784264, g: 0.9811321, b: 0.6748951, a: 1}
   m_Intensity: 6
   m_Range: 4.035881
@@ -6821,7 +6821,7 @@ Light:
     serializedVersion: 2
     m_Bits: 4294967295
   m_RenderingLayerMask: 1
-  m_Lightmapping: 4
+  m_Lightmapping: 2
   m_LightShadowCasterMode: 0
   m_AreaSize: {x: 1, y: 1}
   m_BounceIntensity: 2
@@ -10128,7 +10128,7 @@ Light:
   m_GameObject: {fileID: 832821073}
   m_Enabled: 1
   serializedVersion: 12
-  m_Type: 0
+  m_Type: 2
   m_Color: {r: 0.9529412, g: 0.46610078, b: 0.1647059, a: 1}
   m_Intensity: 30
   m_Range: 10.971253
@@ -10810,7 +10810,7 @@ Light:
   m_GameObject: {fileID: 889968957}
   m_Enabled: 1
   serializedVersion: 12
-  m_Type: 2
+  m_Type: 1
   m_Color: {r: 0.99215686, g: 0.6115921, b: 0.16470586, a: 1}
   m_Intensity: 3
   m_Range: 7.0438895
@@ -14308,7 +14308,7 @@ Light:
   m_GameObject: {fileID: 1135545739}
   m_Enabled: 1
   serializedVersion: 12
-  m_Type: 2
+  m_Type: 0
   m_Color: {r: 0.6709741, g: 0.44918123, b: 0.9245283, a: 1}
   m_Intensity: 6
   m_Range: 12.74161
@@ -15709,7 +15709,7 @@ Light:
   m_GameObject: {fileID: 1248155682}
   m_Enabled: 1
   serializedVersion: 12
-  m_Type: 1
+  m_Type: 0
   m_Color: {r: 0.20225172, g: 0.6928658, b: 0.9528302, a: 1}
   m_Intensity: 0.2
   m_Range: 10
@@ -16663,7 +16663,7 @@ Light:
   m_GameObject: {fileID: 1356464437}
   m_Enabled: 1
   serializedVersion: 12
-  m_Type: 2
+  m_Type: 0
   m_Color: {r: 0.5184195, g: 0.48542383, b: 0.9811321, a: 1}
   m_Intensity: 4
   m_Range: 9.103794
@@ -20282,7 +20282,7 @@ Light:
   m_GameObject: {fileID: 1592969363}
   m_Enabled: 1
   serializedVersion: 12
-  m_Type: 2
+  m_Type: 0
   m_Color: {r: 0.25098038, g: 0.6448265, b: 1, a: 1}
   m_Intensity: 2
   m_Range: 4.037388
@@ -24079,7 +24079,7 @@ Light:
   m_GameObject: {fileID: 1887577729}
   m_Enabled: 1
   serializedVersion: 12
-  m_Type: 1
+  m_Type: 0
   m_Color: {r: 1, g: 0.88571554, b: 0.7028302, a: 1}
   m_Intensity: 1.2
   m_Range: 10

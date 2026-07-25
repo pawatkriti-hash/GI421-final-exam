@@ -3278,13 +3278,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 326729701}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.878, y: 0.21, z: 0.474}
+  m_LocalRotation: {x: -0, y: -0, z: 0.8783604, w: 0.47799915}
+  m_LocalPosition: {x: 0.87800014, y: 0.20999992, z: 0.474}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1715962316}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -1317.11}
 --- !u!108 &326729703
 Light:
   m_ObjectHideFlags: 0
@@ -3294,9 +3294,9 @@ Light:
   m_GameObject: {fileID: 326729701}
   m_Enabled: 1
   serializedVersion: 12
-  m_Type: 2
+  m_Type: 0
   m_Color: {r: 1, g: 0.7077388, b: 0.30607963, a: 1}
-  m_Intensity: 0.5
+  m_Intensity: 0.52
   m_Range: 3.2989383
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -4864,7 +4864,7 @@ Light:
   m_GameObject: {fileID: 441612158}
   m_Enabled: 1
   serializedVersion: 12
-  m_Type: 1
+  m_Type: 0
   m_Color: {r: 0.8033998, g: 0.9318959, b: 0.9622642, a: 1}
   m_Intensity: 0.9
   m_Range: 10
@@ -4905,7 +4905,7 @@ Light:
     serializedVersion: 2
     m_Bits: 24576
   m_RenderingLayerMask: 1
-  m_Lightmapping: 4
+  m_Lightmapping: 2
   m_LightShadowCasterMode: 0
   m_AreaSize: {x: 1, y: 1}
   m_BounceIntensity: 0
@@ -8222,9 +8222,9 @@ Light:
   m_GameObject: {fileID: 737905097}
   m_Enabled: 1
   serializedVersion: 12
-  m_Type: 2
+  m_Type: 1
   m_Color: {r: 1, g: 0.7077388, b: 0.30607963, a: 1}
-  m_Intensity: 0.5
+  m_Intensity: 0.16
   m_Range: 3.4347978
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -9102,7 +9102,7 @@ Light:
   serializedVersion: 12
   m_Type: 0
   m_Color: {r: 1, g: 0.8260417, b: 0.4669811, a: 1}
-  m_Intensity: 12
+  m_Intensity: 32.5
   m_Range: 6.0297375
   m_SpotAngle: 99.48203
   m_InnerSpotAngle: 62.679173
